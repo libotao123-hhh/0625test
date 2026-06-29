@@ -1,0 +1,7 @@
+{
+   "created_at" : "20260625T115349Z",
+   "seed_file" : "../0625test.osm",
+   "steps" : [],
+   "updated_at" : "20260625T120223Z",
+   "weather_file" : "CHN_Beijing.Beijing.545110_CSWD.epw"
+}

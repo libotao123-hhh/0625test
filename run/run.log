@@ -1,0 +1,114 @@
+[23:48:12.756169 DEBUG] [openstudio.workflow.OSWorkflow] Removing existing run directory: C:/Users/11380/AppData/Local/Temp/osmodel-1597-b8fc-3afc-3c32-1782390728-0/resources/run
+[23:48:12.757168 DEBUG] [openstudio.workflow.OSWorkflow] Registering that the workflow has started with the adapter
+[23:48:12.757168 DEBUG] [openstudio.workflow.OSWorkflow] Initialization - selected = true
+[23:48:12.757670 DEBUG] [openstudio.workflow.OSWorkflow] The root_dir for the datapoint is C:/Users/11380/AppData/Local/Temp/osmodel-1597-b8fc-3afc-3c32-1782390728-0/resources
+[23:48:12.757670 DEBUG] [openstudio.workflow.OSWorkflow] Removing existing generated files directory: C:/Users/11380/AppData/Local/Temp/osmodel-1597-b8fc-3afc-3c32-1782390728-0/resources/generated_files
+[23:48:12.758673 DEBUG] [openstudio.workflow.OSWorkflow] Creating generated files directory: C:/Users/11380/AppData/Local/Temp/osmodel-1597-b8fc-3afc-3c32-1782390728-0/resources/generated_files
+[23:48:12.758673 DEBUG] [openstudio.workflow.OSWorkflow] Removing existing reports directory: C:/Users/11380/AppData/Local/Temp/osmodel-1597-b8fc-3afc-3c32-1782390728-0/resources/reports
+[23:48:12.759675 INFO] [openstudio.workflow.OSWorkflow] Attempting to validate the measure workflow
+[23:48:12.759675 INFO] [openstudio.workflow.OSWorkflow] Validated the measure workflow
+[23:48:12.759675 DEBUG] [openstudio.workflow.OSWorkflow] Finding and loading the seed file
+[23:48:12.767177 INFO] [openstudio.worklow.Util] Loading OSM model
+[23:48:12.767177 INFO] [openstudio.worklow.Util] Reading in OSM model C:/Users/11380/AppData/Local/Temp/osmodel-1597-b8fc-3afc-3c32-1782390728-0/0625test.osm
+[23:48:12.772183 DEBUG] [openstudio.osversion.VersionTranslator] Starting translation from Version 3.11.0.
+[23:48:12.810207 DEBUG] [openstudio.osversion.VersionTranslator] Initial model has 1010 objects.
+[23:48:12.810207 DEBUG] [openstudio.osversion.VersionTranslator] Final model has 1010 objects in IDF form.
+[23:48:12.825713 DEBUG] [utilities.idf.Workspace] Workspace::isValid called.
+[23:48:12.880253 DEBUG] [openstudio.osversion.VersionTranslator] Final model has 1010 objects in Model form.
+[23:48:12.885253 DEBUG] [openstudio.workflow.OSWorkflow] Initialize the weather file from osw
+[23:48:12.885253 DEBUG] [openstudio.workflow.OSWorkflow] Search for weather file defined by osw CHN_Beijing.Beijing.545110_CSWD.epw
+[23:48:12.897260 INFO] [openstudio.EpwFile] Found 3 ground temperature depths in the EPW file 'C:/Users/11380/AppData/Local/Temp/osmodel-1597-b8fc-3afc-3c32-1782390728-0/resources/files/CHN_Beijing.Beijing.545110_CSWD.epw'
+[23:48:12.897260 DEBUG] [openstudio.EpwFile] No Daylightings Saving start Date
+[23:48:12.929782 INFO] [openstudio.EpwFile] Header start day of the week and actual start day of the week do not match in EPW file 'C:/Users/11380/AppData/Local/Temp/osmodel-1597-b8fc-3afc-3c32-1782390728-0/resources/files/CHN_Beijing.Beijing.545110_CSWD.epw'. Data will be treated as typical (TMY)
+[23:48:12.931284 DEBUG] [openstudio.workflow.OSWorkflow] OpenStudioMeasures - selected = true
+[23:48:12.931284 INFO] [openstudio.workflow.OSWorkflow] Beginning to execute OpenStudio Measures
+[23:48:12.931284 DEBUG] [openstudio.workflow.OSWorkflow] Finding measures of type ModelMeasure
+[23:48:12.931284 INFO] [openstudio.workflow.OSWorkflow] Finished applying OpenStudio Measures.
+[23:48:12.931284 INFO] [openstudio.workflow.OSWorkflow] Beginning to execute Reporting Measures's Model Output Requests
+[23:48:12.931284 DEBUG] [openstudio.workflow.OSWorkflow] Finding measures of type ReportingMeasure
+[23:48:12.931284 INFO] [openstudio.workflow.OSWorkflow] Finished applying Reporting Measures's Model Output Requests.
+[23:48:12.975689 DEBUG] [openstudio.workflow.OSWorkflow] Translator - selected = true
+[23:48:12.978193 INFO] [openstudio.workflow.OSWorkflow] Beginning the translation to IDF
+[23:48:12.983195 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - Vending - CZ4-8 is not referenced by any space, it will not be translated.
+[23:48:12.983195 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - BreakRoom - CZ1-3 is not referenced by any space, it will not be translated.
+[23:48:12.983195 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - IT_Room - CZ4-8 is not referenced by any space, it will not be translated.
+[23:48:12.984195 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - Lobby - CZ1-3 is not referenced by any space, it will not be translated.
+[23:48:12.984195 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - ClosedOffice - CZ1-3 is not referenced by any space, it will not be translated.
+[23:48:12.984195 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - OpenOffice - CZ1-3 is not referenced by any space, it will not be translated.
+[23:48:12.985196 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - Conference - CZ1-3 is not referenced by any space, it will not be translated.
+[23:48:12.985196 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - Corridor - CZ1-3 is not referenced by any space, it will not be translated.
+[23:48:12.985196 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - WholeBuilding - Md Office - CZ1-3 is not referenced by any space, it will not be translated.
+[23:48:12.985196 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - Elec/MechRoom - CZ1-3 is not referenced by any space, it will not be translated.
+[23:48:12.986195 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - IT_Room - CZ1-3 is not referenced by any space, it will not be translated.
+[23:48:12.986195 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - WholeBuilding - Sm Office - CZ1-3 is not referenced by any space, it will not be translated.
+[23:48:12.986195 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - PrintRoom - CZ1-3 is not referenced by any space, it will not be translated.
+[23:48:12.986195 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - Restroom - CZ1-3 is not referenced by any space, it will not be translated.
+[23:48:12.987195 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - Stair - CZ1-3 is not referenced by any space, it will not be translated.
+[23:48:12.987195 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - Corridor - CZ4-8 is not referenced by any space, it will not be translated.
+[23:48:12.987698 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - Storage - CZ1-3 is not referenced by any space, it will not be translated.
+[23:48:12.987698 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - PrintRoom - CZ4-8 is not referenced by any space, it will not be translated.
+[23:48:12.987698 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - WholeBuilding - Lg Office - CZ1-3 is not referenced by any space, it will not be translated.
+[23:48:12.987698 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - Vending - CZ1-3 is not referenced by any space, it will not be translated.
+[23:48:12.988701 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - BreakRoom - CZ4-8 is not referenced by any space, it will not be translated.
+[23:48:12.988701 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - ClosedOffice - CZ4-8 is not referenced by any space, it will not be translated.
+[23:48:12.988701 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - Conference - CZ4-8 is not referenced by any space, it will not be translated.
+[23:48:12.988701 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - WholeBuilding - Sm Office - CZ4-8 is not referenced by any space, it will not be translated.
+[23:48:12.989704 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - WholeBuilding - Md Office - CZ4-8 is not referenced by any space, it will not be translated.
+[23:48:12.989704 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - Elec/MechRoom - CZ4-8 is not referenced by any space, it will not be translated.
+[23:48:12.989704 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - Lobby - CZ4-8 is not referenced by any space, it will not be translated.
+[23:48:12.990704 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - Restroom - CZ4-8 is not referenced by any space, it will not be translated.
+[23:48:12.990704 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - Stair - CZ4-8 is not referenced by any space, it will not be translated.
+[23:48:12.990704 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - Storage - CZ4-8 is not referenced by any space, it will not be translated.
+[23:48:12.990704 INFO] [openstudio.energyplus.ForwardTranslator] SpaceType 189.1-2009 - Office - WholeBuilding - Lg Office - CZ4-8 is not referenced by any space, it will not be translated.
+[23:48:13.012716 DEBUG] [openstudio.model.SimulationControl] You have zonal equipment and design days, and SimulationControl::DoZoneSizingCalculation is defaulted: turning on.
+[23:48:13.012716 DEBUG] [openstudio.model.SimulationControl] You have AirLoopHVAC(s) and design day(s), and SimulationControl::DoSystemSizingCalculation is defaulted: assuming on.
+[23:48:13.012716 DEBUG] [openstudio.model.SimulationControl] You have PlantLoop(s) and design days, and SimulationControl::DoPlantSizingCalculation is defaulted: assuming on.
+[23:48:13.015716 WARN] [openstudio.energyplus.ForwardTranslator] Object of type 'OS:ShadingControl' and named 'Shading Control 1' does not control any SubSurfaces, it will not be translated
+[23:48:13.060756 INFO] [openstudio.workflow.OSWorkflow] Successfully translated to IDF
+[23:48:13.060756 DEBUG] [openstudio.workflow.OSWorkflow] EnergyPlusMeasures - selected = true
+[23:48:13.060756 INFO] [openstudio.workflow.OSWorkflow] Beginning to execute EnergyPlus Measures.
+[23:48:13.060756 DEBUG] [openstudio.workflow.OSWorkflow] Finding measures of type EnergyPlusMeasure
+[23:48:13.060756 INFO] [openstudio.workflow.OSWorkflow] Finished applying EnergyPlus Measures.
+[23:48:13.062757 DEBUG] [openstudio.workflow.OSWorkflow] ModelicaMeasures - selected = false
+[23:48:13.062757 INFO] [openstudio.workflow.OSWorkflow] Skipping job ModelicaMeasures
+[23:48:13.062757 DEBUG] [openstudio.workflow.OSWorkflow] PreProcess - selected = true
+[23:48:13.083411 INFO] [openstudio.workflow.OSWorkflow] Beginning to collect EnergyPlus output requests from Reporting measures.
+[23:48:13.083411 DEBUG] [openstudio.workflow.OSWorkflow] Finding measures of type ReportingMeasure
+[23:48:13.083411 INFO] [openstudio.workflow.OSWorkflow] Finished collecting EnergyPlus output requests from Reporting measures.
+[23:48:13.083411 INFO] [openstudio.workflow.OSWorkflow] Running EnergyPlus Preprocess
+[23:48:13.084413 INFO] [openstudio.workflow.OSWorkflow] Finished preprocess job for EnergyPlus simulation
+[23:48:13.103455 DEBUG] [openstudio.workflow.OSWorkflow] Saved final IDF as C:/Users/11380/AppData/Local/Temp/osmodel-1597-b8fc-3afc-3c32-1782390728-0/resources/run/in.idf
+[23:48:13.103455 DEBUG] [openstudio.workflow.OSWorkflow] EnergyPlus - selected = true
+[23:48:13.104455 DEBUG] [openstudio.OSWorkflow.prepareEnergyPlusDir] Original Directory: D:/OpenStudioApplication/bin
+[23:48:13.104455 DEBUG] [openstudio.OSWorkflow.prepareEnergyPlusDir] Changing To run directory: C:/Users/11380/AppData/Local/Temp/osmodel-1597-b8fc-3afc-3c32-1782390728-0/resources/run
+[23:48:13.104455 DEBUG] [ApplicationPathHelpers] getOpenStudioModule, szPath = 'D:\OpenStudioApplication\bin\openstudiolib.dll'
+[23:48:13.105455 DEBUG] [PathHelpers] completeAndNormalize: result = D:/OpenStudioApplication/bin/openstudiolib.dll
+[23:48:13.105455 DEBUG] [ApplicationPathHelpers] getOpenStudioModule, found 'D:/OpenStudioApplication/bin/openstudiolib.dll'
+[23:48:13.105455 DEBUG] [ApplicationPathHelpers] Searching for EnergyPlus in 'D:/OpenStudioApplication/EnergyPlus/energyplus.exe'
+[23:48:13.105455 DEBUG] [PathHelpers] completeAndNormalize: result = D:/OpenStudioApplication/EnergyPlus/energyplus.exe
+[23:48:13.105455 DEBUG] [ApplicationPathHelpers] Found EnergyPlus at 'D:/OpenStudioApplication/EnergyPlus/energyplus.exe'
+[23:48:13.105455 DEBUG] [PathHelpers] completeAndNormalize: result = D:/OpenStudioApplication/EnergyPlus/energyplus.exe
+[23:48:13.116964 INFO] [openstudio.OSWorkflow.prepareEnergyPlusDir] EnergyPlus executable path is D:/OpenStudioApplication/EnergyPlus/energyplus.exe
+[23:48:13.116964 INFO] [openstudio.OSWorkflow.prepareEnergyPlusDir] ExpandObjects executable path is D:/OpenStudioApplication/EnergyPlus/ExpandObjects.exe
+[23:48:13.116964 INFO] [openstudio.workflow.OSWorkflow] Starting simulation in run directory: C:/Users/11380/AppData/Local/Temp/osmodel-1597-b8fc-3afc-3c32-1782390728-0/resources/run
+[23:48:13.135492 INFO] [openstudio.workflow.OSWorkflow] Running command '"D:/OpenStudioApplication\EnergyPlus\ExpandObjects.exe"'
+[23:48:13.215568 INFO] [openstudio.workflow.OSWorkflow] Running command '"D:/OpenStudioApplication\EnergyPlus\energyplus.exe" in.idf'
+[23:48:18.493175 INFO] [openstudio.workflow.OSWorkflow] EnergyPlus returned '0'
+[23:48:18.494176 INFO] [openstudio.workflow.OSWorkflow] EnergyPlus finished with 7650 warnings and 0 severe errors
+[23:48:18.494176 INFO] [openstudio.OSWorkflow.prepareEnergyPlusDir] Removing any copied EnergyPlus files
+[23:48:18.496176 DEBUG] [openstudio.OSWorkflow.prepareEnergyPlusDir] Changing Current Directory back to: D:/OpenStudioApplication/bin
+[23:48:18.497177 DEBUG] [openstudio.workflow.OSWorkflow] Modelica - selected = false
+[23:48:18.497177 INFO] [openstudio.workflow.OSWorkflow] Skipping job Modelica
+[23:48:18.497177 DEBUG] [openstudio.workflow.OSWorkflow] ReportingMeasures - selected = true
+[23:48:18.497680 INFO] [openstudio.workflow.OSWorkflow] Beginning to execute Reporting Measures.
+[23:48:18.497680 DEBUG] [openstudio.workflow.OSWorkflow] Finding measures of type ReportingMeasure
+[23:48:18.497680 INFO] [openstudio.workflow.OSWorkflow] Finished applying Reporting Measures.
+[23:48:18.499689 DEBUG] [openstudio.workflow.OSWorkflow] PostProcess - selected = true
+[23:48:18.499689 INFO] [openstudio.workflow.OSWorkflow] Gathering reports
+[23:48:18.500689 INFO] [openstudio.workflow.Util] Run directory: C:/Users/11380/AppData/Local/Temp/osmodel-1597-b8fc-3afc-3c32-1782390728-0/resources/run
+[23:48:18.500689 INFO] [openstudio.workflow.Util] Reports directoryC:/Users/11380/AppData/Local/Temp/osmodel-1597-b8fc-3afc-3c32-1782390728-0/resources
+[23:48:18.500689 INFO] [openstudio.workflow.Util] Saving EnergyPlus HTML report to C:/Users/11380/AppData/Local/Temp/osmodel-1597-b8fc-3afc-3c32-1782390728-0/resources/reports/eplustbl.html
+[23:48:18.502693 INFO] [openstudio.workflow.OSWorkflow] Finished gathering reports
+[23:48:18.502693 DEBUG] [openstudio.workflow.OSWorkflow] Cleanup - selected = true
+[23:48:18.502693 INFO] [openstudio.workflow.OSWorkflow] Beginning cleanup of the run directory
+[23:48:18.505693 INFO] [openstudio.workflow.OSWorkflow] Finished cleanup of the run directory

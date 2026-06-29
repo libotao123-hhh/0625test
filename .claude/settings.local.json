@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip show *)",
+      "Bash(pip install *)",
+      "PowerShell(pip install *)",
+      "PowerShell(python -m pip install pyenergyplus 2>&1)",
+      "PowerShell(python --version 2>&1; python -c \"import sys; print\\(sys.executable\\)\" 2>&1)",
+      "PowerShell(Get-Command *)",
+      "PowerShell(& \"C:\\\\Users\\\\11380\\\\AppData\\\\Local\\\\Microsoft\\\\WindowsApps\\\\python.exe\" --version 2>&1)",
+      "WebFetch(domain:energyplus.readthedocs.io)",
+      "WebSearch",
+      "WebFetch(domain:raw.githubusercontent.com)"
+    ]
+  }
+}
